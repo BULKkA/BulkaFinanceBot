@@ -1,0 +1,18 @@
+[project]
+name = "bfb-telegram-expense-bot"
+version = "0.1.0"
+description = "Telegram bot for personal and shared expense tracking"
+requires-python = ">=3.11"
+dependencies = [
+    "aiogram>=3.0.0,<4.0.0",
+    "SQLAlchemy>=2.0.0,<3.0.0",
+    "asyncpg>=0.27.0",
+    "python-dotenv>=1.0.0"
+]
+
+[tool.poetry]
+# optional, if poetry is used
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
